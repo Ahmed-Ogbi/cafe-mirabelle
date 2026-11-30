@@ -18,6 +18,9 @@ HTML
 CSS
 Adaptation aux mobiles
 
+<img width="1247" height="647" alt="Capture d&#39;écran 2026-11-30 162922" src="https://github.com/user-attachments/assets/7c1840d8-9ac3-41e8-a3b4-270c7549c1c1" />
+
+
 En dessous de 700 px de large, l'en-tête et le menu passent en colonne, et les grilles s'affichent sur une seule colonne.
 
 Structure du projet
