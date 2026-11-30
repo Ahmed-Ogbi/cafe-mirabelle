@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Café Mirabelle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <div class="logo">☕ Café Mirabelle</div>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#histoire">Histoire</a>
+        <a href="#carte">Carte</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#acces">Accès</a>
+        <a href="#reservation">Réservation</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="accueil">
+        <div>
+            <h1>Bienvenue au Café Mirabelle</h1>
+            <p>Un café chaleureux, des produits gourmands et des moments à partager.</p>
+            <a class="btn" href="#carte">Découvrir la carte</a>
+        </div>
+    </section>
+
+    <section id="histoire">
+        <h2>Notre histoire</h2>
+        <div class="split">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80" alt="Intérieur chaleureux du café">
+            <div>
+                <h3>Un petit coin de bonheur</h3>
+                <p>Le Café Mirabelle est un lieu convivial où savourer un bon café, déguster une pâtisserie et partager un moment agréable.</p>
+                <p>Nous vous accueillons dans un cadre chaleureux pour une pause pleine de douceur.</p>
+                <a class="btn" href="#reservation">Venez nous voir</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="carte">
+        <h2>Notre carte</h2>
+        <p class="intro">Découvrez nos gourmandises.</p>
+
+        <div class="cards">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Gâteau gourmand">
+                <div>
+                    <h3>Gâteau du jour</h3>
+                    <p>Une pâtisserie gourmande.</p>
+                    <p class="price">4,50 €</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Tasse de café">
+                <div>
+                    <h3>Café crème</h3>
+                    <p>Un café pour une pause douceur.</p>
+                    <p class="price">3,20 €</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Dessert gourmand">
+                <div>
+                    <h3>Formule goûter</h3>
+                    <p>Une boisson et une pâtisserie.</p>
+                    <p class="price">6,50 €</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="galerie">
+        <h2>Notre galerie</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=700&q=80" alt="Café accueillant">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80" alt="Intérieur du café">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Gâteau maison">
+        </div>
+    </section>
+
+    <section id="acces">
+        <h2>Nous trouver</h2>
+        <div class="access">
+            <div>
+                <h3>Venez nous rendre visite</h3>
+                <p><strong>Adresse :</strong> 25 rue Claude Tillier, 75012 Paris.</p>
+                <p><strong>Horaires :</strong> Lundi - Vendredi : 08h45 - 18h00</p>
+                <p><strong>E-mail :</strong> Ahmedogbi@cafemirabelle.fr</p>
+                <a class="btn" href="#reservation">Nous contacter</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Salle de restaurant">
+        </div>
+    </section>
+
+    <section id="reservation">
+        <h2>Réserver une table</h2>
+        <p class="intro">Remplissez le formulaire pour préparer votre demande.</p>
+
+        <form action="#reservation" method="get">
+            <label for="nom">Votre nom</label>
+            <input id="nom" name="nom" required placeholder="Votre nom">
+
+            <label for="email">Votre e-mail</label>
+            <input id="email" type="email" name="email" required placeholder="vous@exemple.fr">
+
+            <label for="date">Date souhaitée</label>
+            <input id="date" type="date" name="date" required>
+
+            <label for="personnes">Nombre de personnes</label>
+            <select id="personnes" name="personnes">
+                <option>1 personne</option>
+                <option>2 personnes</option>
+                <option>3 personnes</option>
+                <option>4 personnes</option>
+                <option>5 personnes ou plus</option>
+            </select>
+
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Une précision ?"></textarea>
+
+            <button type="submit">Envoyer la demande</button>
+        </form>
+
+        <p class="intro">Formulaire de démonstration : aucune réservation réelle n'est envoyée.</p>
+    </section>
+</main>
+
+<footer>
+    <p><strong>Café Mirabelle</strong> — Une pause pleine de douceur.</p>
+    <p>© 2026 Café Mirabelle | Site réalisé par OGBI AHMED.</p>
+</footer>
+</body>
+</html>
