@@ -29,6 +29,7 @@ text
 ├── index.html   # Contenu de la page
 ├── style.css    # Mise en forme
 └── README.MD    # Documentation
+
 Lancer le site
 
 Ouvrir index.html dans un navigateur. Une connexion Internet est nécessaire pour afficher les images, hébergées sur Unsplash.
@@ -36,7 +37,6 @@ Ouvrir index.html dans un navigateur. Une connexion Internet est nécessaire pou
 Informations pratiques
 Adresse : 25 rue Claude Tillier, 75012 Paris
 Horaires : du lundi au vendredi, de 08h45 à 18h00
-Auteur
 
 Site réalisé par Ahmed Ogbi.
 
